@@ -1,5 +1,5 @@
 ## 业务知识
-* [PKI](https://github.com/chengyan1984/myeID/wiki/%E4%B8%9A%E5%8A%A1%E7%9F%A5%E8%AF%86)
+* [PKI](PKI)
 * [HMAC](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * [个人编码](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [eSEeID](http://onevcat.github.io/Kingfisher/)
