@@ -1,5 +1,6 @@
 **eID业务知识**
 * [PKI](PKI)
+* [HMAC](HMAC)
 ***
 **eID服务流程**
 ***
