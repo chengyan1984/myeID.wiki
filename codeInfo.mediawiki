@@ -1,697 +1,1717 @@
 {| class="wikitable"
 |-
+! No
 ! 详细结果码
 ! 面向AP
 ! 面向IDSP
 |-
-| 第一行第一列
-| 第一行第二列
-| 第一行第三列
-|-
-0000000	验证成功	验证成功
-|-
-0101001	version为空	version为空
-|-
-0101002	app_id为空	app_id为空
-|-
-0101003	return_url为空	biz_type为空
-|-
-0101004	biz_type为空	biz_time为空
-|-
-0101005	biz_time为空	return_url为空
-|-
-0101006	biz_sequence_id为空	biz_sequence_id为空
-|-
-0101007	security_factor为空	security_factor为空
-|-
-0101008	encrypt_factor为空	sign_factor为空
-|-
-0101009	sign_factor为空	encrypt_factor为空
-|-
-0101010	encrypt_type为空	encrypt_type为空
-|-
-0101011	sign_type为空	sign_type为空
-|-
-0101012	sign为空	sign为空
-|-
-0101013	-	-
-|-
-0101014	user_id_info为空	idsp_id为空
-|-
-0101015	name为空	user_id_info为空
-|-
-0101016	idnum为空	name为空
-|-
-0101017	idtype为空	idnum为空
-|-
-0101018	idcarrier为空	eid_cert_id为空
-|-
-0101019	eid_cert_id为空	eid_issuer为空
-|-
-0101020	eid_issuer为空	eid_issuer_sn为空
-|-
-0101021	eid_issuer_sn为空	eid_sn为空
-|-
-0101022	eid_sn为空	data_to_sign为空
-|-
-0101023	data_to_sign为空	eid_sign为空
-|-
-0101024	eid_sign为空	eid_sign_algorithm为空
-|-
-0101025	eid_sign_algorithm为空	idcarrier为空
-|-
-0101026	biz_data为空	app_info为空
-|-
-0101027	eid_req_packet为空	app_name为空
-|-
-0101028	eid_sign_packet为空	cmp_name为空
-|-
-0101029	verify_type为空	domain_name为空
-|-
-0101030	random为空	ip_addr为空
-|-
-0101031	inner_data为空	
-|-
-0101032	cipher_data为空	app_icon为空
-|-
-0101033	relation_id为空	bizs为空
-|-
-0101034	tag_type为空	
-|-
-0101035	eid_tag为空	action_type为空
-|-
-0101036	eid_license_random为空	
-|-
-0101037	url_received_signpass为空	idtype为空
-|-
-0101038	url_received_result为空	province为空
-|-
-0101039	-	city为空
-|-
-0101040	-	org_type为空
-|-
-0101041	-	contact1为空
-|-
-0101042	-	contact1_tel为空
-|-
-0101043	-	contact1_email为空
-|-
-0101044	-	contact2为空
-|-
-0101045	-	contact2_tel为空
-|-
-0101046	-	contact2_email为空
-|-
-0101047	-	app_salt为空
-|-
-0101048	-	org_code为空
-|-
-0101049	-	biz_data为空
-|-
-0101050	-	eid_req_packet为空
-|-
-0101051	-	verify_type为空
-|-
-0101052	-	random为空
-|-
-0101053	-	inner_data为空
-|-
-0101054	-	cipher_data为空
-|-
-0101055	-	relation_id为空
-|-
-0101056	-	tag_type为空
-|-
-0101057	-	eid_tag为空
-|-
-0101058	-	url_received_signpass为空
-|-
-0101059	-	url_received_result为空
-|-
-0101060	-	msisdn为空
-|-
-0101061	-	eid_sign_packet为空
-|-
-0199001	prikey_sign为空	prikey_sign为空
-|-
-0199002	p10为空	p10为空
-|-
-0199003	pubkey_algorithm为空	pubkey_algorithm为空
-|-
-0199004	reqid为空	-
-|-
-0199005	issue_person_id为空	-
-|-
-0199006	bankcardnum为空	-
-|-
-0199007	mobile为空	-
-|-
-0199008	qry_begin_date为空	-
-|-
-0199009	qry_end_date为空	-
-|-
-0199010	clt_state为空	-
-|-
-0199011	auth_code为空	-
-|-
-0199012	token为空	-
-|-
-0199013	二维码（qrcode）为空	-
-|-
-0199014	重定向url（redirect_url）为空	-
-|-
-0199015	msisdn为空	msisdn为空
-|-
-0199016	auth_type为空	-
-|-
-0199017	grade为空	-
-|-
-0199018	-	-
-|-
-0199019	-	-
-|-
-0199020	pagesize为空	-
-|-
-0199021	pageindex为空	-
-|-
-0199022	-	-
-|-
-0199023	issue_id为空	-
-|-
-0199024	issue_person_id为空	-
-|-
-0199025	bankcardnum为空	-
-|-
-0199026	mobile为空	-
-|-
-0199027	qry_begin_date为空	-
-|-
-0199028	qry_end_date为空	-
-|-
-0199029	clt_state为空	-
-|-
-0199030	auth_code为空	-
-|-
-0199031	token为空	-
-|-
-0199032	二维码（qrcode）为空	-
-|-
-0199033	重定向url（redirect_url）为空	-
-|-
-0199034	auth_type为空	-
-|-
-0199035	grade为空	-
-|-
-0199036	protocol_hash为空	protocol_hash为空
-|-
-0199037	-	action_flag为空
-|-
-0199043	protocol_cert_hash为空	-
-|-
-0199044	-	relation_id为空
-|-
-0199045	issue_ca为空	issue_ca为空
-|-
-0199046	-	-
-|-
-0199047	-	-
-|-
-0199048	-	-
-|-
-0199049	-	-
-|-
-0199050	-	-
-|-
-0199051	-	-
-|-
-0199052	phone_num为空	-
-|-
-0199053	terminal_id为空	-
-|-
-0199054	biz_seq_id为空	-
-|-
-0199055	id_card_front_photo为空	-
-|-
-0199056	id_card_back_photo为空	-
-|-
-0199057	portrait为空	-
-|-
-0199058	pin为空	-
-|-
-0199059	-	-
-|-
-0199060	-	-
-|-
-0199061	req_token为空	-
-|-
-0199062	qry_begin_time为空	-
-|-
-0199063	qry_end_time为空	-
-|-
-0199064	old_pin为空	-
-|-
-0199065	new_pin为空	-
-|-
-0199066	authorized_appid为空	-
-|-
-0102001	return_url格式错误	biz_time格式错误
-|-
-0102002	biz_time格式错误	return_url格式错误
-|-
-0102003	biz_sequence_id格式错误	-
-|-
-0102004	data_to_sign格式错误	-
-|-
-0102005	security_factor格式错误	data_to_sign格式错误
-|-
-0102006	报文格式不正确	call_back_url格式错误
-|-
-0102007	Idcarrier格式错误	ip_addr格式错误
-|-
-0102008	Attach格式错误（超长）	app_icon格式错误
-|-
-0102009	user_id_info格式错误	idcarrier格式错误
-|-
-0102010	biz_data格式错误	user_id_info格式错误
-|-
-0102011	Idnum格式不正确	biz_sequence_id格式错误
-|-
-0102012	name格式错误	attach格式错误（超长）
-|-
-0102013	-	bizs格式错误
-|-
-0102014	eid_cert_id格式错误	biz_data格式错误
-|-
-0102015	extension格式错误	idnum格式错误
-|-
-0102016	eid_req_packet格式错误	name格式错误
-|-
-0102017	eid_sign_packet格式错误	security_factor格式错误（非json）
-|-
-0102018	data_to_be_displayed格式错误	eid_cert_id格式错误
-|-
-0102019	random格式不正确	extension格式错误
-|-
-0102020	inner_data格式不正确	contact1_tel格式错误
-|-
-0102021	cipher_data格式不正确	contact1_email格式错误
-|-
-0102022	eid_tag格式错误	contact2_tel格式错误
-|-
-0102023	url_received_signpass格式错误	contact2_email格式错误
-|-
-0102024	url_received_result格式错误	报文格式错误
-|-
-0102025	eid_qrcode格式错误	cert_sign_p10格式错误
-|-
-0102026	-	eid_req_packet格式错误
-|-
-0102027	-	eid_sign_packet格式错误
-|-
-0102028	-	data_to_be_displayed格式错误
-|-
-0102029	-	random格式错误
-|-
-0102030	-	inner_data格式错误
-|-
-0102031	-	cipher_data格式错误
-|-
-0102032	-	eid_tag格式错误
-|-
-0102033	-	url_received_signpass格式错误
-|-
-0102034	-	url_received_result格式错误
-|-
-0198001	issue_person_id格式错误	-
-|-
-0198002	qry_begin_date格式错误	-
-|-
-0198003	qry_end_date格式错误	-
-|-
-0198004	issue_id格式错误	-
-|-
-0198005	mobile格式错误	-
-|-
-0198006	withdraw_limit格式错误	-
-|-
-0198007	clt_state格式错误	-
-|-
-0198008	data_to_be_displayed格式错误	data_to_be_displayed格式错误
-|-
-0198009	msisdn格式错误	msisdn格式错误
-|-
-0198010	image格式不正确	-
-|-
-0198011	-	-
-|-
-0198012	-	-
-|-
-0198013	-	-
-|-
-0198014	qry_begin_date格式错误	-
-|-
-0198015	qry_end_date格式错误	-
-|-
-0198016	issue_id格式错误	-
-|-
-|-
-0198017	mobile格式错误	-
-|-
-0198018	withdraw_limit格式错误	-
-|-
-0198019	clt_state格式错误	-
-|-
-0198020	-	-
-|-
-0198021	msisdn格式错误	msisdn格式错误
-|-
-0198022	image格式不正确	-
-|-
-0198036	qry_begin_time格式错误	-
-|-
-0198037	qry_end_time格式错误	-
-|-
-0198038	验证过程不完整	-
-|-
-0103001	version无效	-
-|-
-0103002	biz_type无效	biz_type无效
-|-
-0103003	encrypt_type无效	eid_sign_algorithm无效
-|-
-0103004	sign_type无效	version无效
-|-
-0103005	-	encrypt_type无效
-|-
-0103006	idtype无效	action_type无效
-|-
-0103007	eid_sign_algorithm无效	idtype无效
-|-
-0103008	encrypt_factor 无效	encrypt_factor无效
-|-
-0103009	sign_factor无效	sign_factor无效
-|-
-0103010	extension无效	sign_type无效
-|-
-0103011	biz_data无效	org_type无效
-|-
-0103012	verify_type无效	province无效
-|-
-0103013	security_class无效	city无效
-|-
-0103014	内部数据版本无效	
-|-
-0103015	tag_type无效	biz_data无效
-|-
-0103016	eid_tag无效	verify_type无效
-|-
-0103017	appeidcode无效	security_class无效
-|-
-0103018	ese_type无效	内部数据版本无效
-|-
-0103019	eid_license_random无效	tag_type无效
-|-
-0103020	-	eid_tag无效
-|-
-0103021	-	appeidcode无效
-|-
-0103022	-	ese_type无效
-|-
-0197001	p10无效	p10无效
-|-
-0197002	pubkey_algorithm无效	pubkey_algorithm无效
-|-
-0197003	prikey_sign无效	prikey_sign无效
-|-
-0197004	bankcardnum无效	-
-|-
-0197005	auth_code无效	-
-|-
-0197006	token无效	-
-|-
-0197007	二维码（qrcode）无效	-
-|-
-0197008	Content-Type 定义错误	Content-Type 定义错误
-|-
-0197009	charset 定义错误	charset 定义错误
-|-
-0197010	idsp-protocol-version 定义错误	idso-protocol-version 定义错误
-|-
-0197011	auth_type无效	-
-|-
-0197012	grade无效	-
-|-
-0197019	mobile参数无效	-
-|-
-0197020	pagesize无效	-
-|-
-0197021	pageindex无效	-
-|-
-0197023	bankcardnum无效	-
-|-
-0197024	auth_code无效	-
-|-
-0197025	token无效	-
-|-
-0197026	二维码（qrcode）无效	-
-|-
-0197027	Content-Type 定义错误	Content-Type 定义错误
-|-
-0197028	charset 定义错误	charset 定义错误
-|-
-0197029	idsp-protocol-version 定义错误	idso-protocol-version 定义错误
-|-
-0197030	auth_type无效	-
-|-
-0197031	grade无效	-
-|-
-0197032	issue_ca无效	issue_ca无效
-|-
-0197033	-	action_flag无效
-|-
-0197036	protocol_cert_hash无效	-
-|-
-0197045	req_token无效	-
-|-
-0197046	qry_begin_time无效	-
-|-
-0197047	qry_end_time无效	-
-|-
-0197048	relation_id无效	relation_id无效
-|-
-0197049	authorized_appid无效	-
-|-
-0201001	sign验证错误	sign验证错误
-|-
-0201002	biz_sequence_id重复	biz_sequence_id重复
-|-
-0201003	biz_time不在有效期范围内	biz_time不在有效期范围内
-|-
-0201004	data_to_sign重复	Data_to_sign重复
-|-
-0201005	data_to_sign不在有效期范围内	请求地址无效（路径上app_id不匹配）
-|-
-0201006	app_id不可用	idsp_id未注册
-|-
-0201007	无权访问相关业务类型（biz_type）	app_id已停用
-|-
-0201008	重复请求（sign重复）	返回idsp错误
-|-
-0201009	app_id未注册	data_to_sign不在有效期范围内
-|-
-0201010	app_id已暂停	app_id已暂停
-|-
-0201011	app_id已停用	无法返回idsp
-|-
-0201012	biz_type未注册	app_id未注册
-|-
-0201013	biz_type已暂停	-
-|-
-0201014	biz_type已停用	idsp_id已停用
-|-
-0201015	请求地址无效（路径上app_id不匹配）	idsp_id已暂停
-|-
-0201017	用户未注册	biz_type未注册（无权限访问）
-|-
-0201018	处理不在有效时间范围内	-
-|-
-0201019	用户不是ese用户	-
-|-
-0201021	-	用户未注册
-|-
-0201022	-	处理不在有效时间范围内
-|-
-0201023	-	用户不是ese用户
-|-
-0299001	issue_id不匹配	-
-|-
-0299003	请求次数超上限	-
-|-
-0299004	issue_id不匹配	-
-|-
-0299005	-	Biz_type已开通
-|-
-0299006	-	Biz_type已注销
-|-
-0299007	-	处理不在有效时间范围内
-|-
-0299008	已存在e身份	-
-|-
-0299009	PIN码验证失败	-
-|-
-0301000	eID证书已注销	-
-|-
-0301001	eID证书已冻结	eID证书已注销
-|-
-0301002	eID证书无效	eID证书已挂起
-|-
-0301003	-	eID载体已注销
-|-
-0301004	-	eID载体已挂起
-|-
-0301005	eID载体已注销	-
-|-
-0301006	eID载体已冻结	-
-|-
-0301009	-	证书已经过期
-|-
-0399001	库中未查到结果数据	-
-|-
-0399002	验证失败	-
-|-
-0399003	用户手机卡不支持SIM认证功能	用户手机卡不支持SIM认证功能
-|-
-0399008	人脸比对失败	-
-|-
-0399016	验证失败	-
-|-
-0399017	用户手机卡不支持SIM认证功能	用户手机卡不支持SIM认证功能
-|-
-0399018	库中无此证件号	库中无此证件号
-|-
-0399019	应用未在数据源注册	应用未在数据源注册
-|-
-0399020	-	无eid卡
-|-
-0399021	-	eid卡未激活
-|-
-0399024	无法生成appeidcode	无法生成appeidcode
-|-
-0399025	-	eid卡已激活
-|-
-0399026	OCR解析失败	-
-|-
-0399027	两照比对失败	-
-|-
-0399028	无效的授权	-
-|-
-0399029	身份证件无效	-
-|-
-0399030	云解码失败	-
-|-
-0399031	无法生成匿名认证信息	无法生成匿名认证信息
-|-
-0302000	user_id_info验证错误	-
-|-
-0302001	eID证书已过期	eID签名错误
-|-
-0302002	eID签名验签失败	-
-|-
-0302004	用户取消	-
-|-
-0302005	eid_sign_algorithm与证书不匹配	user_id_info验证错误
-|-
-0302006	hmac算法不支持	hmac算法不支持
-|-
-0302007	biz_data验证错误	eid_sign_algorithm与证书不匹配
-|-
-0302008	人脸信息验证失败	cert_sign_p10错误（签发失败）
-|-
-0302009	卡片内部认证失败	用户取消
-|-
-0302010	cipher_data解密失败	biz_data验证错误
-|-
-0302011	-	人脸信息验证失败
-|-
-0302012	-	eidSignPacket校验错误
-|-
-0302013	-	eID签名失败
-|-
-0302014	-	卡片内部认证失败
-|-
-0302015	-	cipher_data解密失败
-|-
-0398001	自定义签名验签失败	自定义签名验签失败
-|-
-0398002	银行卡四要素验证不一致	-
-|-
-0398003	grade不匹配	-
-|-
-0398004	issue_ca与APPID不匹配	issue_ca与APPID不匹配
-|-
-0398005	业务处理超时	biz_data验证错误
-|-
-0398007	无法获取设备相关权限	-
-|-
-0398008	eidSignPacket校验错误	-
-|-
-0303001	-	密钥更新失败
-|-
-0303002	-	app注册审核不通过
-|-
-0303003	-	当前状态与请求状态相同
-|-
-0303004	-	不支持的状态改变顺序
-|-
-0303005	-	list中已存在重复项
-|-
-0303006	-	应用状态未完全同步
-|-
-0304002	eidSignPacket校验错误	-
-|-
-0304004	eID签名失败	-
-|-
-0401000	系统异常	服务器异常
-|-
-0401001	-	请求MIDP错误
-|-
-0401002	-	数据异常
-|-
-0401003	-	重复数据，重复处理
-|-
-0401004	发送短信错误	异步接口成功返回后收到响应参数的sign验证失败
-|-
-0401005	-	服务不支持
-|-
-0401006	数据异常	-
-|-
-0401007	重复数据，重复处理	-
-|-
-0401008	异步接口成功返回后收到响应参数的sign验证失败	
-|-
-0401009	服务不支持	-
-|-
-0501001	无法返回AP（URL不可达）	-
-|-
-0501002	返回AP错误（URL为空）	-
-|-
-0501030	-	AP和AS是否托管不对应
-|-
-0599000	交易失败	交易失败
-|-
-0599001	余额不足	余额不足
-|-
-0599002	计费标准未录入	计费标准未录入
-|-
-0599003	账户未充值	账户未充值
-|-
-0599004	AP数据未录入	AP数据未录入
-|-
-0599005	扣款处理异常	扣款处理异常
-|-
-0599006	退款处理异常	退款处理异常
-|-
-0599007	AP账号不存在	AP账号不存在
-|-
-0599008	服务接口状态不存在	服务接口状态不存在
+| 2
+| 0101001
+| version为空
+| version为空
+|-
+| 3
+| 0101002
+| app_id为空
+| app_id为空
+|-
+| 4
+| 0101003
+| return_url为空
+| biz_type为空
+|-
+| 5
+| 0101004
+| biz_type为空
+| biz_time为空
+|-
+| 6
+| 0101005
+| biz_time为空
+| return_url为空
+|-
+| 7
+| 0101006
+| biz_sequence_id为空
+| biz_sequence_id为空
+|-
+| 8
+| 0101007
+| security_factor为空
+| security_factor为空
+|-
+| 9
+| 0101008
+| encrypt_factor为空
+| sign_factor为空
+|-
+| 10
+| 0101009
+| sign_factor为空
+| encrypt_factor为空
+|-
+| 11
+| 0101010
+| encrypt_type为空
+| encrypt_type为空
+|-
+| 12
+| 0101011
+| sign_type为空
+| sign_type为空
+|-
+| 13
+| 0101012
+| sign为空
+| sign为空
+|-
+| 14
+| 0101013
+| -
+| -
+|-
+| 15
+| 0101014
+| user_id_info为空
+| idsp_id为空
+|-
+| 16
+| 0101015
+| name为空
+| user_id_info为空
+|-
+| 17
+| 0101016
+| idnum为空
+| name为空
+|-
+| 18
+| 0101017
+| idtype为空
+| idnum为空
+|-
+| 19
+| 0101018
+| idcarrier为空
+| eid_cert_id为空
+|-
+| 20
+| 0101019
+| eid_cert_id为空
+| eid_issuer为空
+|-
+| 21
+| 0101020
+| eid_issuer为空
+| eid_issuer_sn为空
+|-
+| 22
+| 0101021
+| eid_issuer_sn为空
+| eid_sn为空
+|-
+| 23
+| 0101022
+| eid_sn为空
+| data_to_sign为空
+|-
+| 24
+| 0101023
+| data_to_sign为空
+| eid_sign为空
+|-
+| 25
+| 0101024
+| eid_sign为空
+| eid_sign_algorithm为空
+|-
+| 26
+| 0101025
+| eid_sign_algorithm为空
+| idcarrier为空
+|-
+| 27
+| 0101026
+| biz_data为空
+| app_info为空
+|-
+| 28
+| 0101027
+| eid_req_packet为空
+| app_name为空
+|-
+| 29
+| 0101028
+| eid_sign_packet为空
+| cmp_name为空
+|-
+| 30
+| 0101029
+| verify_type为空
+| domain_name为空
+|-
+| 31
+| 0101030
+| random为空
+| ip_addr为空
+|-
+| 32
+| 0101031
+| inner_data为空
+| 
+|-
+| 33
+| 0101032
+| cipher_data为空
+| app_icon为空
+|-
+| 34
+| 0101033
+| relation_id为空
+| bizs为空
+|-
+| 35
+| 0101034
+| tag_type为空
+| 
+|-
+| 36
+| 0101035
+| eid_tag为空
+| action_type为空
+|-
+| 37
+| 0101036
+| eid_license_random为空
+| 
+|-
+| 38
+| 0101037
+| url_received_signpass为空
+| idtype为空
+|-
+| 39
+| 0101038
+| url_received_result为空
+| province为空
+|-
+| 40
+| 0101039
+| -
+| city为空
+|-
+| 41
+| 0101040
+| -
+| org_type为空
+|-
+| 42
+| 0101041
+| -
+| contact1为空
+|-
+| 43
+| 0101042
+| -
+| contact1_tel为空
+|-
+| 44
+| 0101043
+| -
+| contact1_email为空
+|-
+| 45
+| 0101044
+| -
+| contact2为空
+|-
+| 46
+| 0101045
+| -
+| contact2_tel为空
+|-
+| 47
+| 0101046
+| -
+| contact2_email为空
+|-
+| 48
+| 0101047
+| -
+| app_salt为空
+|-
+| 49
+| 0101048
+| -
+| org_code为空
+|-
+| 50
+| 0101049
+| -
+| biz_data为空
+|-
+| 51
+| 0101050
+| -
+| eid_req_packet为空
+|-
+| 52
+| 0101051
+| -
+| verify_type为空
+|-
+| 53
+| 0101052
+| -
+| random为空
+|-
+| 54
+| 0101053
+| -
+| inner_data为空
+|-
+| 55
+| 0101054
+| -
+| cipher_data为空
+|-
+| 56
+| 0101055
+| -
+| relation_id为空
+|-
+| 57
+| 0101056
+| -
+| tag_type为空
+|-
+| 58
+| 0101057
+| -
+| eid_tag为空
+|-
+| 59
+| 0101058
+| -
+| url_received_signpass为空
+|-
+| 60
+| 0101059
+| -
+| url_received_result为空
+|-
+| 61
+| 0101060
+| -
+| msisdn为空
+|-
+| 62
+| 0101061
+| -
+| eid_sign_packet为空
+|-
+| 63
+| 0199001
+| prikey_sign为空
+| prikey_sign为空
+|-
+| 64
+| 0199002
+| p10为空
+| p10为空
+|-
+| 65
+| 0199003
+| pubkey_algorithm为空
+| pubkey_algorithm为空
+|-
+| 66
+| 0199004
+| reqid为空
+| -
+|-
+| 67
+| 0199005
+| issue_person_id为空
+| -
+|-
+| 68
+| 0199006
+| bankcardnum为空
+| -
+|-
+| 69
+| 0199007
+| mobile为空
+| -
+|-
+| 70
+| 0199008
+| qry_begin_date为空
+| -
+|-
+| 71
+| 0199009
+| qry_end_date为空
+| -
+|-
+| 72
+| 0199010
+| clt_state为空
+| -
+|-
+| 73
+| 0199011
+| auth_code为空
+| -
+|-
+| 74
+| 0199012
+| token为空
+| -
+|-
+| 75
+| 0199013
+| 二维码（qrcode）为空
+| -
+|-
+| 76
+| 0199014
+| 重定向url（redirect_url）为空
+| -
+|-
+| 77
+| 0199015
+| msisdn为空
+| msisdn为空
+|-
+| 78
+| 0199016
+| auth_type为空
+| -
+|-
+| 79
+| 0199017
+| grade为空
+| -
+|-
+| 80
+| 0199018
+| -
+| -
+|-
+| 81
+| 0199019
+| -
+| -
+|-
+| 82
+| 0199020
+| pagesize为空
+| -
+|-
+| 83
+| 0199021
+| pageindex为空
+| -
+|-
+| 84
+| 0199022
+| -
+| -
+|-
+| 85
+| 0199023
+| issue_id为空
+| -
+|-
+| 86
+| 0199024
+| issue_person_id为空
+| -
+|-
+| 87
+| 0199025
+| bankcardnum为空
+| -
+|-
+| 88
+| 0199026
+| mobile为空
+| -
+|-
+| 89
+| 0199027
+| qry_begin_date为空
+| -
+|-
+| 90
+| 0199028
+| qry_end_date为空
+| -
+|-
+| 91
+| 0199029
+| clt_state为空
+| -
+|-
+| 92
+| 0199030
+| auth_code为空
+| -
+|-
+| 93
+| 0199031
+| token为空
+| -
+|-
+| 94
+| 0199032
+| 二维码（qrcode）为空
+| -
+|-
+| 95
+| 0199033
+| 重定向url（redirect_url）为空
+| -
+|-
+| 96
+| 0199034
+| auth_type为空
+| -
+|-
+| 97
+| 0199035
+| grade为空
+| -
+|-
+| 98
+| 0199036
+| protocol_hash为空
+| protocol_hash为空
+|-
+| 99
+| 0199037
+| -
+| action_flag为空
+|-
+| 100
+| 0199043
+| protocol_cert_hash为空
+| -
+|-
+| 101
+| 0199044
+| -
+| relation_id为空
+|-
+| 102
+| 0199045
+| issue_ca为空
+| issue_ca为空
+|-
+| 103
+| 0199046
+| -
+| -
+|-
+| 104
+| 0199047
+| -
+| -
+|-
+| 105
+| 0199048
+| -
+| -
+|-
+| 106
+| 0199049
+| -
+| -
+|-
+| 107
+| 0199050
+| -
+| -
+|-
+| 108
+| 0199051
+| -
+| -
+|-
+| 109
+| 0199052
+| phone_num为空
+| -
+|-
+| 110
+| 0199053
+| terminal_id为空
+| -
+|-
+| 111
+| 0199054
+| biz_seq_id为空
+| -
+|-
+| 112
+| 0199055
+| id_card_front_photo为空
+| -
+|-
+| 113
+| 0199056
+| id_card_back_photo为空
+| -
+|-
+| 114
+| 0199057
+| portrait为空
+| -
+|-
+| 115
+| 0199058
+| pin为空
+| -
+|-
+| 116
+| 0199059
+| -
+| -
+|-
+| 117
+| 0199060
+| -
+| -
+|-
+| 118
+| 0199061
+| req_token为空
+| -
+|-
+| 119
+| 0199062
+| qry_begin_time为空
+| -
+|-
+| 120
+| 0199063
+| qry_end_time为空
+| -
+|-
+| 121
+| 0199064
+| old_pin为空
+| -
+|-
+| 122
+| 0199065
+| new_pin为空
+| -
+|-
+| 123
+| 0199066
+| authorized_appid为空
+| -
+|-
+| 124
+| 0102001
+| return_url格式错误
+| biz_time格式错误
+|-
+| 125
+| 0102002
+| biz_time格式错误
+| return_url格式错误
+|-
+| 126
+| 0102003
+| biz_sequence_id格式错误
+| -
+|-
+| 127
+| 0102004
+| data_to_sign格式错误
+| -
+|-
+| 128
+| 0102005
+| security_factor格式错误
+| data_to_sign格式错误
+|-
+| 129
+| 0102006
+| 报文格式不正确
+| call_back_url格式错误
+|-
+| 130
+| 0102007
+| Idcarrier格式错误
+| ip_addr格式错误
+|-
+| 131
+| 0102008
+| Attach格式错误（超长）
+| app_icon格式错误
+|-
+| 132
+| 0102009
+| user_id_info格式错误
+| idcarrier格式错误
+|-
+| 133
+| 0102010
+| biz_data格式错误
+| user_id_info格式错误
+|-
+| 134
+| 0102011
+| Idnum格式不正确
+| biz_sequence_id格式错误
+|-
+| 135
+| 0102012
+| name格式错误
+| attach格式错误（超长）
+|-
+| 136
+| 0102013
+| -
+| bizs格式错误
+|-
+| 137
+| 0102014
+| eid_cert_id格式错误
+| biz_data格式错误
+|-
+| 138
+| 0102015
+| extension格式错误
+| idnum格式错误
+|-
+| 139
+| 0102016
+| eid_req_packet格式错误
+| name格式错误
+|-
+| 140
+| 0102017
+| eid_sign_packet格式错误
+| security_factor格式错误（非json）
+|-
+| 141
+| 0102018
+| data_to_be_displayed格式错误
+| eid_cert_id格式错误
+|-
+| 142
+| 0102019
+| random格式不正确
+| extension格式错误
+|-
+| 143
+| 0102020
+| inner_data格式不正确
+| contact1_tel格式错误
+|-
+| 144
+| 0102021
+| cipher_data格式不正确
+| contact1_email格式错误
+|-
+| 145
+| 0102022
+| eid_tag格式错误
+| contact2_tel格式错误
+|-
+| 146
+| 0102023
+| url_received_signpass格式错误
+| contact2_email格式错误
+|-
+| 147
+| 0102024
+| url_received_result格式错误
+| 报文格式错误
+|-
+| 148
+| 0102025
+| eid_qrcode格式错误
+| cert_sign_p10格式错误
+|-
+| 149
+| 0102026
+| -
+| eid_req_packet格式错误
+|-
+| 150
+| 0102027
+| -
+| eid_sign_packet格式错误
+|-
+| 151
+| 0102028
+| -
+| data_to_be_displayed格式错误
+|-
+| 152
+| 0102029
+| -
+| random格式错误
+|-
+| 153
+| 0102030
+| -
+| inner_data格式错误
+|-
+| 154
+| 0102031
+| -
+| cipher_data格式错误
+|-
+| 155
+| 0102032
+| -
+| eid_tag格式错误
+|-
+| 156
+| 0102033
+| -
+| url_received_signpass格式错误
+|-
+| 157
+| 0102034
+| -
+| url_received_result格式错误
+|-
+| 158
+| 0198001
+| issue_person_id格式错误
+| -
+|-
+| 159
+| 0198002
+| qry_begin_date格式错误
+| -
+|-
+| 160
+| 0198003
+| qry_end_date格式错误
+| -
+|-
+| 161
+| 0198004
+| issue_id格式错误
+| -
+|-
+| 162
+| 0198005
+| mobile格式错误
+| -
+|-
+| 163
+| 0198006
+| withdraw_limit格式错误
+| -
+|-
+| 164
+| 0198007
+| clt_state格式错误
+| -
+|-
+| 165
+| 0198008
+| data_to_be_displayed格式错误
+| data_to_be_displayed格式错误
+|-
+| 166
+| 0198009
+| msisdn格式错误
+| msisdn格式错误
+|-
+| 167
+| 0198010
+| image格式不正确
+| -
+|-
+| 168
+| 0198011
+| -
+| -
+|-
+| 169
+| 0198012
+| -
+| -
+|-
+| 170
+| 0198013
+| -
+| -
+|-
+| 171
+| 0198014
+| qry_begin_date格式错误
+| -
+|-
+| 172
+| 0198015
+| qry_end_date格式错误
+| -
+|-
+| 173
+| 0198016
+| issue_id格式错误
+| -
+|-
+| 174
+| 0198017
+| mobile格式错误
+| -
+|-
+| 175
+| 0198018
+| withdraw_limit格式错误
+| -
+|-
+| 176
+| 0198019
+| clt_state格式错误
+| -
+|-
+| 177
+| 0198020
+| -
+| -
+|-
+| 178
+| 0198021
+| msisdn格式错误
+| msisdn格式错误
+|-
+| 179
+| 0198022
+| image格式不正确
+| -
+|-
+| 180
+| 0198036
+| qry_begin_time格式错误
+| -
+|-
+| 181
+| 0198037
+| qry_end_time格式错误
+| -
+|-
+| 182
+| 0198038
+| 验证过程不完整
+| -
+|-
+| 183
+| 0103001
+| version无效
+| -
+|-
+| 184
+| 0103002
+| biz_type无效
+| biz_type无效
+|-
+| 185
+| 0103003
+| encrypt_type无效
+| eid_sign_algorithm无效
+|-
+| 186
+| 0103004
+| sign_type无效
+| version无效
+|-
+| 187
+| 0103005
+| -
+| encrypt_type无效
+|-
+| 188
+| 0103006
+| idtype无效
+| action_type无效
+|-
+| 189
+| 0103007
+| eid_sign_algorithm无效
+| idtype无效
+|-
+| 190
+| 0103008
+| encrypt_factor 无效
+| encrypt_factor无效
+|-
+| 191
+| 0103009
+| sign_factor无效
+| sign_factor无效
+|-
+| 192
+| 0103010
+| extension无效
+| sign_type无效
+|-
+| 193
+| 0103011
+| biz_data无效
+| org_type无效
+|-
+| 194
+| 0103012
+| verify_type无效
+| province无效
+|-
+| 195
+| 0103013
+| security_class无效
+| city无效
+|-
+| 196
+| 0103014
+| 内部数据版本无效
+| 
+|-
+| 197
+| 0103015
+| tag_type无效
+| biz_data无效
+|-
+| 198
+| 0103016
+| eid_tag无效
+| verify_type无效
+|-
+| 199
+| 0103017
+| appeidcode无效
+| security_class无效
+|-
+| 200
+| 0103018
+| ese_type无效
+| 内部数据版本无效
+|-
+| 201
+| 0103019
+| eid_license_random无效
+| tag_type无效
+|-
+| 202
+| 0103020
+| -
+| eid_tag无效
+|-
+| 203
+| 0103021
+| -
+| appeidcode无效
+|-
+| 204
+| 0103022
+| -
+| ese_type无效
+|-
+| 205
+| 0197001
+| p10无效
+| p10无效
+|-
+| 206
+| 0197002
+| pubkey_algorithm无效
+| pubkey_algorithm无效
+|-
+| 207
+| 0197003
+| prikey_sign无效
+| prikey_sign无效
+|-
+| 208
+| 0197004
+| bankcardnum无效
+| -
+|-
+| 209
+| 0197005
+| auth_code无效
+| -
+|-
+| 210
+| 0197006
+| token无效
+| -
+|-
+| 211
+| 0197007
+| 二维码（qrcode）无效
+| -
+|-
+| 212
+| 0197008
+| Content-Type 定义错误
+| Content-Type 定义错误
+|-
+| 213
+| 0197009
+| charset 定义错误
+| charset 定义错误
+|-
+| 214
+| 0197010
+| idsp-protocol-version 定义错误
+| idso-protocol-version 定义错误
+|-
+| 215
+| 0197011
+| auth_type无效
+| -
+|-
+| 216
+| 0197012
+| grade无效
+| -
+|-
+| 217
+| 0197019
+| mobile参数无效
+| -
+|-
+| 218
+| 0197020
+| pagesize无效
+| -
+|-
+| 219
+| 0197021
+| pageindex无效
+| -
+|-
+| 220
+| 0197023
+| bankcardnum无效
+| -
+|-
+| 221
+| 0197024
+| auth_code无效
+| -
+|-
+| 222
+| 0197025
+| token无效
+| -
+|-
+| 223
+| 0197026
+| 二维码（qrcode）无效
+| -
+|-
+| 224
+| 0197027
+| Content-Type 定义错误
+| Content-Type 定义错误
+|-
+| 225
+| 0197028
+| charset 定义错误
+| charset 定义错误
+|-
+| 226
+| 0197029
+| idsp-protocol-version 定义错误
+| idso-protocol-version 定义错误
+|-
+| 227
+| 0197030
+| auth_type无效
+| -
+|-
+| 228
+| 0197031
+| grade无效
+| -
+|-
+| 229
+| 0197032
+| issue_ca无效
+| issue_ca无效
+|-
+| 230
+| 0197033
+| -
+| action_flag无效
+|-
+| 231
+| 0197036
+| protocol_cert_hash无效
+| -
+|-
+| 232
+| 0197045
+| req_token无效
+| -
+|-
+| 233
+| 0197046
+| qry_begin_time无效
+| -
+|-
+| 234
+| 0197047
+| qry_end_time无效
+| -
+|-
+| 235
+| 0197048
+| relation_id无效
+| relation_id无效
+|-
+| 236
+| 0197049
+| authorized_appid无效
+| -
+|-
+| 237
+| 0201001
+| sign验证错误
+| sign验证错误
+|-
+| 238
+| 0201002
+| biz_sequence_id重复
+| biz_sequence_id重复
+|-
+| 239
+| 0201003
+| biz_time不在有效期范围内
+| biz_time不在有效期范围内
+|-
+| 240
+| 0201004
+| data_to_sign重复
+| Data_to_sign重复
+|-
+| 241
+| 0201005
+| data_to_sign不在有效期范围内
+| 请求地址无效（路径上app_id不匹配）
+|-
+| 242
+| 0201006
+| app_id不可用
+| idsp_id未注册
+|-
+| 243
+| 0201007
+| 无权访问相关业务类型（biz_type）
+| app_id已停用
+|-
+| 244
+| 0201008
+| 重复请求（sign重复）
+| 返回idsp错误
+|-
+| 245
+| 0201009
+| app_id未注册
+| data_to_sign不在有效期范围内
+|-
+| 246
+| 0201010
+| app_id已暂停
+| app_id已暂停
+|-
+| 247
+| 0201011
+| app_id已停用
+| 无法返回idsp
+|-
+| 248
+| 0201012
+| biz_type未注册
+| app_id未注册
+|-
+| 249
+| 0201013
+| biz_type已暂停
+| -
+|-
+| 250
+| 0201014
+| biz_type已停用
+| idsp_id已停用
+|-
+| 251
+| 0201015
+| 请求地址无效（路径上app_id不匹配）
+| idsp_id已暂停
+|-
+| 252
+| 0201017
+| 用户未注册
+| biz_type未注册（无权限访问）
+|-
+| 253
+| 0201018
+| 处理不在有效时间范围内
+| -
+|-
+| 254
+| 0201019
+| 用户不是ese用户
+| -
+|-
+| 255
+| 0201021
+| -
+| 用户未注册
+|-
+| 256
+| 0201022
+| -
+| 处理不在有效时间范围内
+|-
+| 257
+| 0201023
+| -
+| 用户不是ese用户
+|-
+| 258
+| 0299001
+| issue_id不匹配
+| -
+|-
+| 259
+| 0299003
+| 请求次数超上限
+| -
+|-
+| 260
+| 0299004
+| issue_id不匹配
+| -
+|-
+| 261
+| 0299005
+| -
+| Biz_type已开通
+|-
+| 262
+| 0299006
+| -
+| Biz_type已注销
+|-
+| 263
+| 0299007
+| -
+| 处理不在有效时间范围内
+|-
+| 264
+| 0299008
+| 已存在e身份
+| -
+|-
+| 265
+| 0299009
+| PIN码验证失败
+| -
+|-
+| 266
+| 0301000
+| eID证书已注销
+| -
+|-
+| 267
+| 0301001
+| eID证书已冻结
+| eID证书已注销
+|-
+| 268
+| 0301002
+| eID证书无效
+| eID证书已挂起
+|-
+| 269
+| 0301003
+| -
+| eID载体已注销
+|-
+| 270
+| 0301004
+| -
+| eID载体已挂起
+|-
+| 271
+| 0301005
+| eID载体已注销
+| -
+|-
+| 272
+| 0301006
+| eID载体已冻结
+| -
+|-
+| 273
+| 0301009
+| -
+| 证书已经过期
+|-
+| 274
+| 0399001
+| 库中未查到结果数据
+| -
+|-
+| 275
+| 0399002
+| 验证失败
+| -
+|-
+| 276
+| 0399003
+| 用户手机卡不支持SIM认证功能
+| 用户手机卡不支持SIM认证功能
+|-
+| 277
+| 0399008
+| 人脸比对失败
+| -
+|-
+| 278
+| 0399016
+| 验证失败
+| -
+|-
+| 279
+| 0399017
+| 用户手机卡不支持SIM认证功能
+| 用户手机卡不支持SIM认证功能
+|-
+| 280
+| 0399018
+| 库中无此证件号
+| 库中无此证件号
+|-
+| 281
+| 0399019
+| 应用未在数据源注册
+| 应用未在数据源注册
+|-
+| 282
+| 0399020
+| -
+| 无eid卡
+|-
+| 283
+| 0399021
+| -
+| eid卡未激活
+|-
+| 284
+| 0399024
+| 无法生成appeidcode
+| 无法生成appeidcode
+|-
+| 285
+| 0399025
+| -
+| eid卡已激活
+|-
+| 286
+| 0399026
+| OCR解析失败
+| -
+|-
+| 287
+| 0399027
+| 两照比对失败
+| -
+|-
+| 288
+| 0399028
+| 无效的授权
+| -
+|-
+| 289
+| 0399029
+| 身份证件无效
+| -
+|-
+| 290
+| 0399030
+| 云解码失败
+| -
+|-
+| 291
+| 0399031
+| 无法生成匿名认证信息
+| 无法生成匿名认证信息
+|-
+| 292
+| 0302000
+| user_id_info验证错误
+| -
+|-
+| 293
+| 0302001
+| eID证书已过期
+| eID签名错误
+|-
+| 294
+| 0302002
+| eID签名验签失败
+| -
+|-
+| 295
+| 0302004
+| 用户取消
+| -
+|-
+| 296
+| 0302005
+| eid_sign_algorithm与证书不匹配
+| user_id_info验证错误
+|-
+| 297
+| 0302006
+| hmac算法不支持
+| hmac算法不支持
+|-
+| 298
+| 0302007
+| biz_data验证错误
+| eid_sign_algorithm与证书不匹配
+|-
+| 299
+| 0302008
+| 人脸信息验证失败
+| cert_sign_p10错误（签发失败）
+|-
+| 300
+| 0302009
+| 卡片内部认证失败
+| 用户取消
+|-
+| 301
+| 0302010
+| cipher_data解密失败
+| biz_data验证错误
+|-
+| 302
+| 0302011
+| -
+| 人脸信息验证失败
+|-
+| 303
+| 0302012
+| -
+| eidSignPacket校验错误
+|-
+| 304
+| 0302013
+| -
+| eID签名失败
+|-
+| 305
+| 0302014
+| -
+| 卡片内部认证失败
+|-
+| 306
+| 0302015
+| -
+| cipher_data解密失败
+|-
+| 307
+| 0398001
+| 自定义签名验签失败
+| 自定义签名验签失败
+|-
+| 308
+| 0398002
+| 银行卡四要素验证不一致
+| -
+|-
+| 309
+| 0398003
+| grade不匹配
+| -
+|-
+| 310
+| 0398004
+| issue_ca与APPID不匹配
+| issue_ca与APPID不匹配
+|-
+| 311
+| 0398005
+| 业务处理超时
+| biz_data验证错误
+|-
+| 312
+| 0398007
+| 无法获取设备相关权限
+| -
+|-
+| 313
+| 0398008
+| eidSignPacket校验错误
+| -
+|-
+| 314
+| 0303001
+| -
+| 密钥更新失败
+|-
+| 315
+| 0303002
+| -
+| app注册审核不通过
+|-
+| 316
+| 0303003
+| -
+| 当前状态与请求状态相同
+|-
+| 317
+| 0303004
+| -
+| 不支持的状态改变顺序
+|-
+| 318
+| 0303005
+| -
+| list中已存在重复项
+|-
+| 319
+| 0303006
+| -
+| 应用状态未完全同步
+|-
+| 320
+| 0304002
+| eidSignPacket校验错误
+| -
+|-
+| 321
+| 0304004
+| eID签名失败
+| -
+|-
+| 322
+| 0401000
+| 系统异常
+| 服务器异常
+|-
+| 323
+| 0401001
+| -
+| 请求MIDP错误
+|-
+| 324
+| 0401002
+| -
+| 数据异常
+|-
+| 325
+| 0401003
+| -
+| 重复数据，重复处理
+|-
+| 326
+| 0401004
+| 发送短信错误
+| 异步接口成功返回后收到响应参数的sign验证失败
+|-
+| 327
+| 0401005
+| -
+| 服务不支持
+|-
+| 328
+| 0401006
+| 数据异常
+| -
+|-
+| 329
+| 0401007
+| 重复数据，重复处理
+| -
+|-
+| 330
+| 0401008
+| 异步接口成功返回后收到响应参数的sign验证失败
+| 
+|-
+| 331
+| 0401009
+| 服务不支持
+| -
+|-
+| 332
+| 0501001
+| 无法返回AP（URL不可达）
+| -
+|-
+| 333
+| 0501002
+| 返回AP错误（URL为空）
+| -
+|-
+| 334
+| 0501030
+| -
+| AP和AS是否托管不对应
+|-
+| 335
+| 0599000
+| 交易失败
+| 交易失败
+|-
+| 336
+| 0599001
+| 余额不足
+| 余额不足
+|-
+| 337
+| 0599002
+| 计费标准未录入
+| 计费标准未录入
+|-
+| 338
+| 0599003
+| 账户未充值
+| 账户未充值
+|-
+| 339
+| 0599004
+| AP数据未录入
+| AP数据未录入
+|-
+| 340
+| 0599005
+| 扣款处理异常
+| 扣款处理异常
+|-
+| 341
+| 0599006
+| 退款处理异常
+| 退款处理异常
+|-
+| 342
+| 0599007
+| AP账号不存在
+| AP账号不存在
+|-
+| 343
+| 0599008
+| 服务接口状态不存在
+| 服务接口状态不存在
 |}
