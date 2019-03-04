@@ -1,7 +1,7 @@
 ## 业务知识
 * [PKI](PKI)
 * [HMAC](HMAC)
-* [个人编码](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [个人编码](eIDcode)
 * [eSEeID](http://onevcat.github.io/Kingfisher/)
 
 ## 服务流程
