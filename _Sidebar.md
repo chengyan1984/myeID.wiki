@@ -1,6 +1,6 @@
 ## 业务知识
 * [PKI](PKI)
-* [HMAC](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [HMAC](HMAC)
 * [个人编码](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [eSEeID](http://onevcat.github.io/Kingfisher/)
 
