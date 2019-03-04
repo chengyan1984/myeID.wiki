@@ -2,7 +2,7 @@
 * [PKI](PKI)
 * [HMAC](HMAC)
 * [个人编码](eIDcode)
-* [eSEeID](http://onevcat.github.io/Kingfisher/)
+* [eSEeID](eSEeID)
 
 ## 服务流程
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
