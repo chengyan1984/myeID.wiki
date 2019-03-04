@@ -15,4 +15,4 @@
 * [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
 
 ## 结果码说明
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [结果码一览](codeInfo)
