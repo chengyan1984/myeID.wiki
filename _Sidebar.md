@@ -5,14 +5,19 @@
 * [eSEeID](eSEeID)
 
 ## 服务流程
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [PKI](PKI)
+* [HMAC](HMAC)
+* [个人编码](eIDcode)
+* [eSEeID](eSEeID)
 
 ## 常见问题
 * [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)
 * [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
 * [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+
+## 产品对接
+* [产品对接](codeInfo)
 
 ## 结果码说明
 * [结果码一览](codeInfo)
