@@ -13,8 +13,8 @@ eID服务规范及标准 第8部分：面向线上应用机构的eID服务接口
 IDSP面向AP接口设计（eSEeID）- V2.2.0.docx  
 华为钱包版本设计说明书_eID电子身份证服务器签名接口（对外）_20181103.docx  
 * **SDK手册**  
-  * eidlinkServer-SDK调用使用手册_V1.0.0.doc  
   * eidlink平台服务端SDK接口调用使用手册_V4.5.0.doc  
+  * eidlinkServer-SDK调用使用手册_V1.0.0.doc（前端返电子证照）  
 
 ***
 
