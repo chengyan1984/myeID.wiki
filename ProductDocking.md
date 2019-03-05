@@ -20,5 +20,7 @@ IDSP面向AP接口设计（eSEeID）- V2.2.0.docx
 
 **面向IDSP**  
 * **接口规范**  
-eID银行卡：eID服务规范及标准 第4部分：面向网络身份服务机构的eID服务接口标准v2.0.0.docx  
-eSEeID：IDSO面向IDSP接口设计20181205.doc  
+  * eID银行卡：eID服务规范及标准 第4部分：面向网络身份服务机构的eID服务接口标准v2.0.0.docx  
+  * eSEeID：IDSO面向IDSP接口设计20181205.doc  
+  
+  
