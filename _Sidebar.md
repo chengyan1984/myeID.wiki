@@ -17,7 +17,7 @@
 * [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
 
 ## 产品对接
-* [产品对接](codeInfo)
+* [产品对接说明](codeInfo)
 
 ## 结果码说明
 * [结果码一览](codeInfo)
