@@ -15,7 +15,7 @@
 * [HMAC](HMAC)
 ***
 **产品对接**
-* [产品对接说明](codeInfo)
+* [产品对接说明](ProductDocking)
 ***
 **eID结果码说明**
-* [结果码一览](codeInfo)
+* [结果码一览](CodeInfo)
